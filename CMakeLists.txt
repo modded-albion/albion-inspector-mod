@@ -29,21 +29,21 @@ add_subdirectory(external/common)
 # thread and the settings.
 add_library(
   moa_inspector_core STATIC
-  src/core/include/moa_mod/inspector/InspectorSettings.h
-  src/core/include/moa_mod/inspector/Protocol.h
-  src/core/include/moa_mod/inspector/QueryTable.h
-  src/core/src/inspector/InspectorSettings.cpp
-  src/core/src/inspector/Protocol.cpp
-  src/core/src/inspector/QueryTable.cpp
+  src/core/moa_mod/inspector/InspectorSettings.h
+  src/core/moa_mod/inspector/Protocol.h
+  src/core/moa_mod/inspector/QueryTable.h
+  src/core/moa_mod/inspector/InspectorSettings.cpp
+  src/core/moa_mod/inspector/Protocol.cpp
+  src/core/moa_mod/inspector/QueryTable.cpp
 )
-target_include_directories(moa_inspector_core PUBLIC src/core/include)
+target_include_directories(moa_inspector_core PUBLIC src/core)
 target_link_libraries(moa_inspector_core PUBLIC moa_common moa_mod_core)
 moa_set_warnings(moa_inspector_core)
 
 if (WIN32)
   # The TCP server on 127.0.0.1. It needs no game: the tests connect to it.
-  add_library(moa_inspector_net STATIC src/net/include/moa_mod/inspector/Server.h src/net/src/Server.cpp)
-  target_include_directories(moa_inspector_net PUBLIC src/net/include)
+  add_library(moa_inspector_net STATIC src/net/moa_mod/inspector/Server.h src/net/moa_mod/inspector/Server.cpp)
+  target_include_directories(moa_inspector_net PUBLIC src/net)
   target_compile_definitions(moa_inspector_net PUBLIC WIN32_LEAN_AND_MEAN NOMINMAX)
   target_link_libraries(moa_inspector_net PUBLIC moa_inspector_core moa_mod_spdlog ws2_32)
   moa_set_warnings(moa_inspector_net)

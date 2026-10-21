@@ -2,7 +2,7 @@
  * Copyright (c) 2026 Masters of Albion Reforged developers
  *****************************************************************************/
 
-#include "moa_mod/inspector/GameQueries.h"
+#include "game/GameQueries.h"
 
 #include <cstdint>
 #include <cstring>

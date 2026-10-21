@@ -11,7 +11,7 @@
 #include <string>
 #include <thread>
 
-#include <moa/common/Result.h>
+#include <common/Result.h>
 
 namespace moa_mod::inspector
 {

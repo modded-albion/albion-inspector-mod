@@ -10,9 +10,9 @@
 #include <string>
 #include <vector>
 
-#include <moa/common/Result.h>
-#include <moa_mod/SettingsFields.h>
-#include <moa_mod/inspector/Protocol.h>
+#include <common/Result.h>
+#include <core/Protocol.h>
+#include <mod_core/SettingsFields.h>
 #include <nlohmann/json.hpp>
 
 namespace moa_mod::inspector

@@ -11,7 +11,7 @@
 #include <string>
 #include <string_view>
 
-#include <moa/common/Result.h>
+#include <common/Result.h>
 #include <nlohmann/json.hpp>
 
 namespace moa_mod::inspector

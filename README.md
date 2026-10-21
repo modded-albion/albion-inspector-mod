@@ -88,7 +88,7 @@ the count of the requests.
 ## How it uses the loader
 
 The DLL exports `MoaModApiVersion`, `MoaModGetInfo` (id `inspector`), `MoaModInit` and `MoaModShutdown`
-(`src/game/moa_mod/inspector/ModMain.cpp`). In `MoaModInit` it finds the IL2CPP exports itself (common
+(`src/game/ModMain.cpp`). In `MoaModInit` it finds the IL2CPP exports itself (common
 `moa_mod_game`), registers the settings section `inspector`, its fields, a readout and a status reader. The server
 starts with the first settings, after the inits of all mods. A loader with no queries (the first loader of version 1)
 gives only the queries of the inspector. Each query thread attaches to IL2CPP only while it answers, because IL2CPP
@@ -108,6 +108,14 @@ Dependencies: vcpkg in manifest mode (`vcpkg.json`: nlohmann-json, spdlog, Googl
 `x64-windows-static`. The presets use `VCPKG_ROOT` = `D:/masters_of_albion/masters_of_albion_reforged/vcpkg` (the
 vcpkg checkout of the reforged repository; this repository has no vcpkg submodule), the binary cache
 `D:/masters_of_albion/cache/vcpkg-archives` and the downloads `D:/masters_of_albion/cache/vcpkg-downloads`.
+
+## Folders and include lines
+
+Each library has one folder: `src/core` (`moa_inspector_core`), `src/net` (`moa_inspector_net`) and `src/game`
+(`inspector.dll`). The targets put `src` on the include path, and common puts `external/common/src` there. An include
+line thus names the library folder and the file, for example `#include <core/Protocol.h>`, `#include <net/Server.h>`
+or `#include <mod_sdk/ModHost.h>`. The folders of common have other names (for example `mod_core`, `mod_game`), so
+an include path never finds two files. The C++ namespaces do not follow the folders.
 
 ## The link to common
 

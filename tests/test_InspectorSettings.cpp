@@ -6,8 +6,8 @@
 #include <filesystem>
 #include <string>
 
+#include <core/InspectorSettings.h>
 #include <gtest/gtest.h>
-#include <moa_mod/inspector/InspectorSettings.h>
 
 using namespace moa_mod;
 using namespace moa_mod::inspector;

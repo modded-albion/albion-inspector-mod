@@ -23,22 +23,22 @@
 #include <utility>
 #include <vector>
 
-#include <moa_mod/api/ModApi.h>
-#include <moa_mod/inspector/InspectorSettings.h>
-#include <moa_mod/inspector/Protocol.h>
-#include <moa_mod/inspector/QueryTable.h>
-#include <moa_mod/inspector/Server.h>
-#include <moa_mod/sdk/HostLogSink.h>
-#include <moa_mod/sdk/ModHost.h>
+#include <core/InspectorSettings.h>
+#include <core/Protocol.h>
+#include <core/QueryTable.h>
+#include <mod_api/ModApi.h>
+#include <mod_sdk/HostLogSink.h>
+#include <mod_sdk/ModHost.h>
+#include <net/Server.h>
 #include <nlohmann/json.hpp>
 #include <spdlog/spdlog.h>
 #include <windows.h>
 
-#include "moa_mod/Il2Cpp.h"
-#include "moa_mod/Managed.h"
-#include "moa_mod/ModStatus.h"
-#include "moa_mod/inspector/Dumper.h"
-#include "moa_mod/inspector/GameQueries.h"
+#include "game/Dumper.h"
+#include "game/GameQueries.h"
+#include "mod_game/Il2Cpp.h"
+#include "mod_game/Managed.h"
+#include "mod_game/ModStatus.h"
 
 namespace moa_mod::inspector
 {

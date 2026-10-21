@@ -7,7 +7,7 @@
 #include <format>
 #include <utility>
 
-#include <moa_mod/inspector/Protocol.h>
+#include <core/Protocol.h>
 
 namespace moa_mod::inspector
 {

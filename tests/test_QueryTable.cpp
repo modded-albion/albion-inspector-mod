@@ -9,8 +9,8 @@
 #include <thread>
 #include <vector>
 
+#include <core/QueryTable.h>
 #include <gtest/gtest.h>
-#include <moa_mod/inspector/QueryTable.h>
 
 using namespace moa_mod::inspector;
 

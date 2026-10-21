@@ -2,7 +2,7 @@
  * Copyright (c) 2026 Masters of Albion Reforged developers
  *****************************************************************************/
 
-#include "Dumper.h"
+#include "game/Dumper.h"
 
 #include <chrono>
 #include <format>

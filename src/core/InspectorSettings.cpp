@@ -7,8 +7,8 @@
 #include <array>
 #include <system_error>
 
-#include <moa_mod/Folders.h>
-#include <moa_mod/inspector/InspectorSettings.h>
+#include <core/InspectorSettings.h>
+#include <mod_core/Folders.h>
 
 namespace moa_mod::inspector
 {

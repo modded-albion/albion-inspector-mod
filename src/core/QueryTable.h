@@ -11,8 +11,8 @@
 #include <string_view>
 #include <vector>
 
-#include <moa/common/Result.h>
-#include <moa_mod/inspector/Protocol.h>
+#include <common/Result.h>
+#include <core/Protocol.h>
 #include <nlohmann/json.hpp>
 
 namespace moa_mod::inspector

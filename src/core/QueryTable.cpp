@@ -9,7 +9,7 @@
 #include <memory>
 #include <utility>
 
-#include <moa_mod/inspector/QueryTable.h>
+#include <core/QueryTable.h>
 
 namespace moa_mod::inspector
 {

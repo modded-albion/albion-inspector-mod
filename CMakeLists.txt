@@ -29,34 +29,34 @@ add_subdirectory(external/common)
 # thread and the settings.
 add_library(
   moa_inspector_core STATIC
-  src/core/moa_mod/inspector/InspectorSettings.h
-  src/core/moa_mod/inspector/Protocol.h
-  src/core/moa_mod/inspector/QueryTable.h
-  src/core/moa_mod/inspector/InspectorSettings.cpp
-  src/core/moa_mod/inspector/Protocol.cpp
-  src/core/moa_mod/inspector/QueryTable.cpp
+  src/core/InspectorSettings.h
+  src/core/Protocol.h
+  src/core/QueryTable.h
+  src/core/InspectorSettings.cpp
+  src/core/Protocol.cpp
+  src/core/QueryTable.cpp
 )
-target_include_directories(moa_inspector_core PUBLIC src/core)
+target_include_directories(moa_inspector_core PUBLIC src)
 target_link_libraries(moa_inspector_core PUBLIC moa_common moa_mod_core)
 moa_set_warnings(moa_inspector_core)
 
 if (WIN32)
   # The TCP server on 127.0.0.1. It needs no game: the tests connect to it.
-  add_library(moa_inspector_net STATIC src/net/moa_mod/inspector/Server.h src/net/moa_mod/inspector/Server.cpp)
-  target_include_directories(moa_inspector_net PUBLIC src/net)
+  add_library(moa_inspector_net STATIC src/net/Server.h src/net/Server.cpp)
+  target_include_directories(moa_inspector_net PUBLIC src)
   target_compile_definitions(moa_inspector_net PUBLIC WIN32_LEAN_AND_MEAN NOMINMAX)
   target_link_libraries(moa_inspector_net PUBLIC moa_inspector_core moa_mod_spdlog ws2_32)
   moa_set_warnings(moa_inspector_net)
 
   add_library(
     inspector SHARED
-    src/game/moa_mod/inspector/Dumper.cpp
-    src/game/moa_mod/inspector/Dumper.h
-    src/game/moa_mod/inspector/GameQueries.cpp
-    src/game/moa_mod/inspector/GameQueries.h
-    src/game/moa_mod/inspector/ModMain.cpp
+    src/game/Dumper.cpp
+    src/game/Dumper.h
+    src/game/GameQueries.cpp
+    src/game/GameQueries.h
+    src/game/ModMain.cpp
   )
-  target_include_directories(inspector PRIVATE src/game)
+  target_include_directories(inspector PRIVATE src)
   target_link_libraries(inspector PRIVATE moa_inspector_core moa_inspector_net moa_mod_game moa_mod_sdk)
   moa_set_warnings(inspector)
 endif ()

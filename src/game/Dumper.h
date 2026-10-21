@@ -10,10 +10,10 @@
 #include <optional>
 #include <string>
 
-#include <moa/common/Result.h>
+#include <common/Result.h>
 #include <nlohmann/json.hpp>
 
-#include "moa_mod/Il2Cpp.h"
+#include "mod_game/Il2Cpp.h"
 
 namespace moa_mod::inspector
 {

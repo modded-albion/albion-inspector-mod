@@ -4,8 +4,8 @@
 
 #include <string>
 
+#include <core/Protocol.h>
 #include <gtest/gtest.h>
-#include <moa_mod/inspector/Protocol.h>
 
 using namespace moa_mod::inspector;
 

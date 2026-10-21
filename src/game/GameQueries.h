@@ -10,9 +10,9 @@
 
 #include <nlohmann/json.hpp>
 
-#include "moa_mod/Il2Cpp.h"
-#include "moa_mod/Managed.h"
-#include "moa_mod/inspector/Dumper.h"
+#include "game/Dumper.h"
+#include "mod_game/Il2Cpp.h"
+#include "mod_game/Managed.h"
 
 namespace moa_mod::inspector
 {

@@ -6,8 +6,8 @@
 #include <exception>
 #include <utility>
 
-#include <moa_mod/inspector/Protocol.h>
-#include <moa_mod/inspector/Server.h>
+#include <core/Protocol.h>
+#include <net/Server.h>
 #include <spdlog/spdlog.h>
 #include <winsock2.h>
 #include <ws2tcpip.h>

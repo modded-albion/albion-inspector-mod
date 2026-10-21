@@ -5,10 +5,10 @@
 #include <array>
 #include <string>
 
+#include <core/Protocol.h>
+#include <core/QueryTable.h>
 #include <gtest/gtest.h>
-#include <moa_mod/inspector/Protocol.h>
-#include <moa_mod/inspector/QueryTable.h>
-#include <moa_mod/inspector/Server.h>
+#include <net/Server.h>
 #include <winsock2.h>
 #include <ws2tcpip.h>
 

@@ -123,6 +123,15 @@ an include path never finds two files. The C++ namespaces do not follow the fold
 Git 2.43 refuses local file submodules by default, so each submodule command needs `-c protocol.file.allow=always`.
 `CMakeLists.txt` includes it with `add_subdirectory(external/common)`.
 
+## Build and test on Linux
+
+The result is the same Windows DLL. The compiler is clang-cl, and Wine runs the tests. The README of `common` lists the
+tools that the build needs.
+
+```
+tools/preset.sh linux-release all
+```
+
 ## Tests
 
 `ctest --preset x64-release` runs the GoogleTest tests: the protocol (the lines, the requests, the answers, the port

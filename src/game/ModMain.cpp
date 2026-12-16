@@ -45,7 +45,7 @@ namespace moa_mod::inspector
 
 namespace
 {
-constexpr const char* k_ModVersion = "0.1.0";
+constexpr const char* k_ModVersion = MOA_MOD_VERSION;
 /// The longest time that a query waits for the main thread. The research mod waits the same time.
 constexpr auto k_MainThreadTimeout = std::chrono::seconds(5);
 /// The two copies of the game on the computer of the developer. The mod writes nothing into them.

@@ -11,7 +11,7 @@ cmake_minimum_required(VERSION 3.25 FATAL_ERROR)
 
 project(
   moa_inspector
-  VERSION 0.1.0
+  VERSION 0.1.1
   LANGUAGES C CXX
 )
 
@@ -57,6 +57,8 @@ if (WIN32)
     src/game/ModMain.cpp
   )
   target_include_directories(inspector PRIVATE src)
+  # The version of the mod comes from project(), so one change of the version is enough.
+  target_compile_definitions(inspector PRIVATE MOA_MOD_VERSION="${PROJECT_VERSION}")
   target_link_libraries(inspector PRIVATE moa_inspector_core moa_inspector_net moa_mod_game moa_mod_sdk)
   moa_set_warnings(inspector)
 endif ()
